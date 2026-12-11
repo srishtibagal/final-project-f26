@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Radio+Canada+Big:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <title>Minecraft Mobs</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="https://unpkg.com/@auroratide/flip-card/lib/define.js"></script>
+</head>
+<body>
+
+    <a href="#main" class="skip-link">Skip to Main Content</a>
+
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        
+
+    <main id="main">
+        <div class="second-head">
+                <button class="btn" id="toggleBtn">Show filters</button>
+            <div class="panel hidden" id="togglePanel">
+                <div class="header" id="filter">
+                    <h3>
+                        Filter
+                    </h3>
+                    <button class="btn-filter" data-filter="*">All</button>
+                    <button class="btn-filter" data-filter="behavior:P">Passive</button>
+                    <button class="btn-filter" data-filter="behavior:N">Neutral</button>
+                    <button class="btn-filter" data-filter="behavior:H">Hostile</button>
+                    <button class="btn-filter" data-filter="behavior:B">Boss</button>
+                    <label for="search">Search mobs</label>
+                    <input type="text" id="search" class="filter-search" placeholder="Search…">
+                    <div class="filter-counter"></div>
+                </div>
+            </div>
+        </div>
+        
+        <h1 class="header">Mobs Cards!</h1>
+            <div id="mob-grid">
+            </div>
+    </main>
+    
+    <script src="js/mobs.js"></script>
+    <script src="js/script.js" type="module"></script>
+</body>
